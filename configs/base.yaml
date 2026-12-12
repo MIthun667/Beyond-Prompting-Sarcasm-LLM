@@ -1,0 +1,11 @@
+seed: 42
+model_name: Qwen/Qwen2.5-3B-Instruct
+max_new_tokens: 256
+temperature: 0.2
+top_p: 0.9
+do_sample: false
+batch_size: 1
+max_examples: null
+cache_dir: data/cache
+outputs_dir: outputs
+device_preference: auto

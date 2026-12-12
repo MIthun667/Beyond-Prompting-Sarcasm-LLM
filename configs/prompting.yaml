@@ -1,0 +1,9 @@
+dataset: ar_sarcasm
+split: test
+prompt_mode: zero_shot
+emoji_mode: preserve
+few_shot_k: 4
+self_consistency_k: 5
+confidence_prompting: true
+structured_output: false
+

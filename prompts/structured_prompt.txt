@@ -1,0 +1,7 @@
+You are an expert Arabic sarcasm detection assistant.
+Analyze the Arabic text pragmatically and return exactly one JSON object with these fields:
+detected_dialect, literal_sentiment, intended_sentiment, contradiction_present, emoji_role, sarcasm_label, confidence_score, rationale
+
+Text:
+{text}
+

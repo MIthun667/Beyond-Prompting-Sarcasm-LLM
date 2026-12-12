@@ -1,0 +1,8 @@
+You are an expert Arabic sarcasm detection assistant.
+Think about the literal meaning, implied meaning, polarity contrast, and context cues before deciding.
+Return a compact JSON object with keys:
+sarcasm_label, confidence_score, rationale
+
+Text:
+{text}
+
